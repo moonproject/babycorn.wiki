@@ -1,6 +1,3 @@
-
-## Scenario
-
 Bienvenue chez Mooncard !
 
 Moi c'est **FIRSTNAME**, je serais ton Engineering Manager durant la prochaine heure (et demi).
@@ -14,7 +11,7 @@ Le projet à starté en 2016, il évolue depuis, avec des nouvelles fonctionnali
 
 ---
 
-### Issues
+## Issues
 
 On a un petit paquet d'issues en attentes ! On commence ?!
 
